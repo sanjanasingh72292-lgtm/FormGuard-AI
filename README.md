@@ -149,11 +149,12 @@ FormGuard AI follows a privacy-first approach:
 
 ## 📊 Development Roadmap
 
-- [ ] Project initialization and architecture design.
-- [ ] Browser extension development.
-- [ ] HTML form detection.
-- [ ] Local form auto-save.
-- [ ] Form recovery functionality.
+- 
+- [x] Project initialization and architecture design.
+- [x] Browser extension development.
+- [x] HTML form detection.
+- [x] Local form auto-save.
+- [x] Form recovery functionality.
 - [ ] Backend API development.
 - [ ] Database integration.
 - [ ] NLP-based error classification.
@@ -163,6 +164,7 @@ FormGuard AI follows a privacy-first approach:
 - [ ] Analytics dashboard.
 - [ ] Testing and security improvements.
 - [ ] Deployment and documentation.
+
 
 ---
 

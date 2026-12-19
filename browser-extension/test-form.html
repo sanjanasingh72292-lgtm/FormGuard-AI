@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FormGuard AI - Test Form</title>
+</head>
+<body>
+
+    <h1>FormGuard AI - Safe Test Form</h1>
+    <p>Testing automatic form saving and recovery.</p>
+
+    <form id="demo-form" name="demo-form">
+
+        <label>
+            Name:
+            <input type="text" name="full_name">
+        </label>
+
+        <br><br>
+
+        <label>
+            Email:
+            <input type="email" name="email">
+        </label>
+
+        <br><br>
+
+        <label>
+            Message:
+            <textarea name="message"></textarea>
+        </label>
+
+        <br><br>
+
+        <button type="submit">Submit Test</button>
+
+    </form>
+
+    <script>
+        document.querySelector("form").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Demo form submitted successfully!");
+        });
+    </script>
+
+</body>
+</html>
